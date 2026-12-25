@@ -24,3 +24,7 @@ Method: medians of completed eBay US sales, price plus shipping, excluding broke
 Machine-readable data: https://canirunlocal.xyz/data/gpu-prices.json
 
 What can your hardware run? https://canirunlocal.xyz
+
+## License
+
+This price data is licensed under [CC BY 4.0](LICENSE). Reuse it freely, including commercially, with credit to Can I Run Local (https://canirunlocal.xyz).
