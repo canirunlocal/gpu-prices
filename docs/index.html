@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Best Used GPU for Local LLM 2026: $/GB Price Board</title>
+<meta name="description" content="Used GPU prices for local AI ranked by dollars per GB of VRAM. eBay US sold medians including shipping, checked Dec 23, 2026, updated weekly.">
+<link rel="canonical" href="https://canirunlocal.github.io/gpu-prices/">
+<style>body{font-family:system-ui,sans-serif;background:#eef1ea;color:#17200f;max-width:860px;margin:0 auto;padding:24px 16px;line-height:1.5}h1{font-size:1.9rem;line-height:1.15}table{border-collapse:collapse;width:100%;background:#fbfcf8;font-family:ui-monospace,monospace;font-size:.92rem}th,td{padding:8px 10px;border-bottom:1px solid #d8ded0;text-align:left}th{background:#17200f;color:#c8f169}a{color:#3f7a12}.note{color:#5a6650;font-size:.92rem}.cta{display:inline-block;background:#3f7a12;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}</style></head>
+<body>
+<h1>Best Used GPU for Local LLM 2026: $/GB Price Board</h1>
+<p>VRAM decides which local models fit. This board ranks used GPUs by dollars per gigabyte of VRAM, from actual sold prices, so a buyer can see what each step up in memory really costs.</p>
+<p class="note">Snapshot checked Dec 23, 2026. GPU prices are eBay US sold medians including shipping. RAM prices are typical used asking prices, labeled asking, never blended with sold prices. Updated weekly in The Monday Price Check.</p>
+<table><tr><th>Card</th><th>VRAM</th><th>Sold median</th><th>Sales</th><th>$/GB</th><th>Target price</th><th>Verdict</th></tr>
+<tr><td>RTX 3060</td><td>12GB</td><td>$357</td><td>232</td><td>$30</td><td>$320</td><td>Cheapest way into 12GB. Runs 14B models at Q4 with room for context.</td></tr>
+<tr><td>Intel Arc B580</td><td>12GB</td><td>$402</td><td>32</td><td>$34</td><td>$360</td><td>Same memory, newer card, thinner used supply and weaker local AI software support than NVIDIA.</td></tr>
+<tr><td>RX 9060 XT</td><td>16GB</td><td>$650</td><td>43</td><td>$41</td><td>$580</td><td>Cheapest 16GB on the board. Check your runtime supports it before buying.</td></tr>
+<tr><td>RTX 4060 Ti</td><td>16GB</td><td>$680</td><td>27</td><td>$43</td><td>$600</td><td>16GB with CUDA. Sold and asking sources disagreed on this card in December, so verify current listings.</td></tr>
+<tr><td>RX 7900 XTX</td><td>24GB</td><td>$1,275</td><td>49</td><td>$53</td><td>$1,125</td><td>Cheapest 24GB by a wide margin. Runtime support is the tradeoff.</td></tr>
+<tr><td>RTX 4070 Ti Super</td><td>16GB</td><td>$1,025</td><td>27</td><td>$64</td><td>$900</td><td>Fast 16GB, poor value per GB. Buy for gaming plus AI, not AI alone.</td></tr>
+<tr><td>RTX 3090</td><td>24GB</td><td>$1,700</td><td>199</td><td>$71</td><td>$1,500</td><td>The default 24GB CUDA card. Deep used supply, high power draw.</td></tr>
+<tr><td>RTX 5070 Ti</td><td>16GB</td><td>$1,325</td><td>78</td><td>$83</td><td>$1,175</td><td>Current generation speed, still 16GB. Memory, not speed, is the local AI wall.</td></tr>
+<tr><td>RTX 4090</td><td>24GB</td><td>$3,182</td><td>71</td><td>$133</td><td>$2,800</td><td>Fastest 24GB option. You pay for speed, not more memory.</td></tr>
+<tr><td>RTX 5090</td><td>32GB</td><td>$6,546</td><td>81</td><td>$205</td><td>$5,800</td><td>Only 32GB consumer card here. Price reflects scarcity, not value.</td></tr>
+</table>
+<p>New RTX 5060 Ti 16GB street price Dec 23, 2026: $799 to $840, labeled new, not a sold median. System RAM, used asking prices Dec 23, 2026: 64GB DDR4 about $500, 64GB DDR5 about $906. RAM matters for MoE models that offload experts to system memory, and it is not cheap right now.</p>
+<h2>Method</h2>
+<p>Medians of completed eBay US sales, price plus shipping, excluding broken, for-parts, bundle, and wrong-variant listings. Sale counts are shown so thin markets are visible. Target price is the level worth setting an alert at, roughly 10 percent under the median. Full methodology: <a href="https://canirunlocal.xyz/methodology/?src=github-pages">canirunlocal.xyz/methodology</a>. Machine-readable data: <a href="https://canirunlocal.xyz/data/gpu-prices.json">gpu-prices.json</a>.</p>
+<h2>What fits on each tier</h2>
+<p>12GB runs 14B models comfortably. 16GB opens 24B to 30B MoE models with offload. 24GB runs dense 32B models and larger MoE models with system RAM. Per-model pages with exact fit tables: <a href="https://canirunlocal.xyz/models/?src=github-pages">canirunlocal.xyz/models</a>, including <a href="https://canirunlocal.xyz/models/qwen3-coder-30b-a3b/?src=github-pages">Qwen3-Coder 30B-A3B</a>, <a href="https://canirunlocal.xyz/models/llama-3-3-70b/?src=github-pages">Llama 3.3 70B</a>, and <a href="https://canirunlocal.xyz/models/deepseek-r1-32b/?src=github-pages">DeepSeek-R1 32B</a>.</p>
+<p><a class="cta" href="https://canirunlocal.xyz/?src=github-pages">What can your hardware run? Check free</a></p>
+<p class="note">Maintained by <a href="https://canirunlocal.xyz/?src=github-pages">Can I Run Local</a>. Price data licensed CC BY 4.0, reuse with credit. Corrections welcome: hello@canirunlocal.xyz.</p>
+</body></html>
